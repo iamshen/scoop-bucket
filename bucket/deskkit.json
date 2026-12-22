@@ -1,12 +1,12 @@
 {
-  "version": "1.0.22-beta.4",
+  "version": "1.0.22-beta.5",
   "description": "Windows desktop organizer with notes, tasks and calendar",
   "homepage": "https://github.com/iamshen/DeskKit",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "hash": "70e73db09b1327e27b89e324c4e6989c6c4219f450e15c5d52fb755de83d4933",
-      "url": "https://github.com/iamshen/DeskKit/releases/download/v1.0.22-beta.4/DeskKit-win-x64-portable.zip"
+      "hash": "68560131455830570a8457a60149c4d585c688af13a5fa1f0c801456d7542306",
+      "url": "https://github.com/iamshen/DeskKit/releases/download/v1.0.22-beta.5/DeskKit-win-x64-portable.zip"
     }
   },
   "shortcuts": [
